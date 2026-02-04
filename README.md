@@ -1,3 +1,7 @@
+![GitHub repo size](https://img.shields.io/github/repo-size/ramonmadeira/game-systems-architecture)
+![GitHub contributors](https://img.shields.io/github/contributors/ramonmadeira/game-systems-architecture)
+![GitHub language count](https://img.shields.io/github/languages/count/ramonmadeira/game-systems-architecture)
+
 # Game Systems Architecture
 
 A modular, event-driven architecture framework for game development, focused on scalability, maintainability, and team onboarding.
